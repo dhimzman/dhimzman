@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-label="Founder Of DhimzLauncher - Web Dev, Game Dev, Minecraft, Blender 3D">
+  <defs>
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#11141c"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="centerWarm" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#ff6e1a" stop-opacity="0.11"/>
+      <stop offset="60%" stop-color="#ea580c" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="slabGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1f29"/>
+      <stop offset="100%" stop-color="#0e1218"/>
+    </linearGradient>
+    <linearGradient id="rimOrange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6e1a" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#ea580c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveEmber1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#431407" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#ea580c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#431407" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="waveEmber2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#9a3412" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#ff6e1a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9a3412" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="b2Clip">
+      <rect x="1" y="1" width="958" height="218" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .heroTitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 38px;
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      text-anchor: middle;
+    }
+    .pillTxt {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      fill: #d1d5db;
+      text-anchor: middle;
+    }
+
+    /* 16s crisp 4-slide cycle: slide 1 is immediately visible at t=0 */
+    .s1 { opacity: 1; animation: slide1 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .s2 { opacity: 0; animation: slide2 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .s3 { opacity: 0; animation: slide3 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .s4 { opacity: 0; animation: slide4 16s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+    @keyframes slide1 {
+      0%, 21% { opacity: 1; transform: translateY(0px); }
+      24.5%, 96.5% { opacity: 0; transform: translateY(-10px); }
+      99%, 100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes slide2 {
+      0%, 24.5% { opacity: 0; transform: translateY(10px); }
+      28%, 46% { opacity: 1; transform: translateY(0px); }
+      49.5%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @keyframes slide3 {
+      0%, 49.5% { opacity: 0; transform: translateY(10px); }
+      53%, 71% { opacity: 1; transform: translateY(0px); }
+      74.5%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @keyframes slide4 {
+      0%, 74.5% { opacity: 0; transform: translateY(10px); }
+      78%, 96% { opacity: 1; transform: translateY(0px); }
+      99.5%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+
+    /* Animated progress bar under headline synced to 4s per slide */
+    .progFill {
+      transform-origin: 416px 124px;
+      animation: progStep 4s ease-in-out infinite;
+    }
+    @keyframes progStep {
+      0% { transform: scaleX(0.08); opacity: 0.5; }
+      18% { transform: scaleX(1); opacity: 1; }
+      85% { transform: scaleX(1); opacity: 0.95; }
+      100% { transform: scaleX(0.08); opacity: 0.4; }
+    }
+
+    /* Gentle architectural margin float (far left/right only, never enters text zone) */
+    .floatL { animation: driftL 9s ease-in-out infinite alternate; }
+    .floatR { animation: driftR 10s ease-in-out infinite alternate; }
+    @keyframes driftL {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-8px); }
+    }
+    @keyframes driftR {
+      0% { transform: translateY(-6px); }
+      100% { transform: translateY(6px); }
+    }
+
+    /* Smooth bottom ember waves (below y=194) */
+    .ew1 { animation: waveDrift1 10s ease-in-out infinite alternate; }
+    .ew2 { animation: waveDrift2 13s ease-in-out infinite alternate; }
+    @keyframes waveDrift1 {
+      0% { transform: translateX(-36px); }
+      100% { transform: translateX(36px); }
+    }
+    @keyframes waveDrift2 {
+      0% { transform: translateX(32px); }
+      100% { transform: translateX(-32px); }
+    }
+
+    /* Subtle breathing glow */
+    .warmBreath { animation: breath 6s ease-in-out infinite alternate; }
+    @keyframes breath {
+      0% { opacity: 0.65; }
+      100% { opacity: 1; }
+    }
+
+    /* Triple slash sequential light pulse */
+    .sl1 { animation: slashGlow 3.2s ease-in-out infinite; }
+    .sl2 { animation: slashGlow 3.2s ease-in-out 0.35s infinite; }
+    .sl3 { animation: slashGlow 3.2s ease-in-out 0.7s infinite; }
+    @keyframes slashGlow {
+      0%, 100% { opacity: 0.45; }
+      45% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#b2Clip)">
+    <rect x="0" y="0" width="960" height="220" fill="url(#bgMain)"/>
+    <rect class="warmBreath" x="0" y="0" width="960" height="220" fill="url(#centerWarm)"/>
+
+    <!-- Far-left subtle floating architectural geometry (x=0..155) -->
+    <g class="floatL" opacity="0.85">
+      <polygon points="-10,230 56,52 104,52 38,230" fill="url(#slabGrad)" stroke="#21262d" stroke-width="1"/>
+      <line x1="104" y1="52" x2="38" y2="230" stroke="url(#rimOrange)" stroke-width="1.6"/>
+      <polygon points="62,230 108,108 136,108 90,230" fill="#131720" stroke="#1f242c" stroke-width="1"/>
+    </g>
+
+    <!-- Far-right subtle floating architectural geometry (x=805..960) -->
+    <g class="floatR" opacity="0.85">
+      <polygon points="856,230 922,52 970,52 904,230" fill="url(#slabGrad)" stroke="#21262d" stroke-width="1"/>
+      <line x1="922" y1="52" x2="856" y2="230" stroke="url(#rimOrange)" stroke-width="1.6"/>
+      <polygon points="820,230 864,108 892,108 848,230" fill="#131720" stroke="#1f242c" stroke-width="1"/>
+    </g>
+
+    <!-- Soft gliding bottom horizon waves strictly along bottom 22px -->
+    <path class="ew1" d="M-60,204 C160,192 360,214 560,200 C740,190 860,212 1020,200 L1020,226 L-60,226 Z" fill="url(#waveEmber1)"/>
+    <path class="ew2" d="M-60,210 C190,200 400,218 620,206 C790,198 900,216 1020,208 L1020,226 L-60,226 Z" fill="url(#waveEmber2)"/>
+
+    <!-- Centered signature animated triple-slash mark -->
+    <g transform="translate(461, 34)">
+      <polygon class="sl1" points="6,0 14,0 8,11 0,11" fill="#ff6e1a"/>
+      <polygon class="sl2" points="18,0 26,0 20,11 12,11" fill="#fb923c"/>
+      <polygon class="sl3" points="30,0 38,0 32,11 24,11" fill="#fdba74"/>
+    </g>
+
+    <!-- Centered animated headlines -->
+    <g class="s1">
+      <text x="480" y="102" class="heroTitle">
+        <tspan fill="#f8fafc">Founder Of </tspan><tspan fill="#ff6e1a">DhimzLauncher</tspan>
+      </text>
+    </g>
+    <g class="s2">
+      <text x="480" y="102" class="heroTitle">
+        <tspan fill="#f8fafc">Web &amp; Game </tspan><tspan fill="#fb923c">Developer</tspan>
+      </text>
+    </g>
+    <g class="s3">
+      <text x="480" y="102" class="heroTitle">
+        <tspan fill="#f8fafc">Minecraft · </tspan><tspan fill="#ff6e1a">Java &amp; Rust</tspan>
+      </text>
+    </g>
+    <g class="s4">
+      <text x="480" y="102" class="heroTitle">
+        <tspan fill="#f8fafc">Blender 3D &amp; </tspan><tspan fill="#fdba74">Prompt Engineer</tspan>
+      </text>
+    </g>
+
+    <!-- Synchronized animated ember divider bar -->
+    <rect x="416" y="122" width="128" height="2.5" rx="1.25" fill="#262b33"/>
+    <rect class="progFill" x="416" y="122" width="128" height="2.5" rx="1.25" fill="#ff6e1a"/>
+
+    <!-- Centered discipline chips (width=530, centered at x=215) -->
+    <g transform="translate(215, 148)">
+      <rect x="0" y="0" width="76" height="28" rx="6" fill="#151921" stroke="#262b33" stroke-width="1"/>
+      <circle cx="13" cy="14" r="2.5" fill="#ff6e1a"/>
+      <text x="44" y="18" class="pillTxt">Web Dev</text>
+
+      <rect x="84" y="0" width="82" height="28" rx="6" fill="#151921" stroke="#262b33" stroke-width="1"/>
+      <circle cx="97" cy="14" r="2.5" fill="#fb923c"/>
+      <text x="131" y="18" class="pillTxt">Game Dev</text>
+
+      <rect x="174" y="0" width="84" height="28" rx="6" fill="#151921" stroke="#262b33" stroke-width="1"/>
+      <circle cx="187" cy="14" r="2.5" fill="#ff6e1a"/>
+      <text x="222" y="18" class="pillTxt">Minecraft</text>
+
+      <rect x="266" y="0" width="88" height="28" rx="6" fill="#151921" stroke="#262b33" stroke-width="1"/>
+      <circle cx="279" cy="14" r="2.5" fill="#fb923c"/>
+      <text x="316" y="18" class="pillTxt">Blender 3D</text>
+
+      <rect x="362" y="0" width="92" height="28" rx="6" fill="#151921" stroke="#262b33" stroke-width="1"/>
+      <circle cx="375" cy="14" r="2.5" fill="#8b949e"/>
+      <text x="414" y="18" class="pillTxt">Java / Rust</text>
+
+      <rect x="462" y="0" width="68" height="28" rx="6" fill="#151921" stroke="#262b33" stroke-width="1"/>
+      <circle cx="475" cy="14" r="2.5" fill="#8b949e"/>
+      <text x="502" y="18" class="pillTxt">Kotlin</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="958" height="218" rx="14" ry="14" fill="none" stroke="#262b33" stroke-width="1"/>
+</svg>
